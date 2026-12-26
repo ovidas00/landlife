@@ -173,7 +173,7 @@ export default function Dashboard() {
         <div className="mb-8 flex items-center gap-4">
           <img src={icon} alt="Logo" className="w-18 h-18 object-contain" />
           <div>
-            <h1 className="text-4xl font-bold text-gray-900 mb-2">Khagrachari Hill District</h1>
+            <h1 className="text-4xl font-bold text-gray-900 mb-2">Bandarban Hill District</h1>
             <p className="text-gray-600">
               Comprehensive view of land document records and upazila-level distribution.
             </p>
